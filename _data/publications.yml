@@ -5,7 +5,7 @@ main:
     conference: under review
     pdf: https://arxiv.org/abs/2612.35038
     page: https://csu-jpg.github.io/LabAtlas.github.io/
-    image: ./assets/LabAtlas.png
+    image: ./assets/LabAtlas.jpg
 
   - title: "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation"
     authors: Yiming Du*, Xuqin Wang* <strong>Yang Bai*</strong>, Tao Wu, Zihao Zhu, Jianfei Li, Riccardo Marin, Gitta Kutyniok, David Rügamer(*Equal contribution.)
