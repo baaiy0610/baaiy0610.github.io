@@ -1,9 +1,24 @@
 main:
+  - title: "Measuring progress in embodied AI for autonomous scientific experimentation"
+    authors: Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen, Jiahao Tang, Yixuan Ye, Linjie Li, <strong>Yang Bai<strong>, Haochen Han, Wenci Xin, Xuehao Tian, Weijia Wu, Alex Jinpeng Wang
+    conference_short: arXiv preprint
+    conference: under review
+    pdf: https://arxiv.org/abs/2612.35038
+    image: ./assets/SDlab.png
+
+  - title: "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation"
+    authors: Yiming Du*, Xuqin Wang* <strong>Yang Bai*</strong>, Tao Wu, Zihao Zhu, Jianfei Li, Riccardo Marin, Gitta Kutyniok, David Rügamer(*Equal contribution.)
+    conference_short: arXiv preprint
+    conference: under review
+    pdf: https://arxiv.org/pdf/2612.18421
+    image: ./assets/ArchaeoRestore.png
+    
   - title: "WISER-RL: A Wake–Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration"
     authors: Kwunhang Wong*, <strong>Yang Bai*</strong>, Qingyang Bao, Liudi Yang, Chenzhi Liu, Jiehong Lin, Wei Huang, Lin Li, Ziyuan Liu, Yujie Yang,  Gitta Kutyniok, Zhongrui Wang, Xiaojuan Qi(*Equal contribution.)
     conference_short: arXiv preprint
     conference: under review
     pdf: https://arxiv.org/pdf/2611.34043
+    page: https://baaiy0610.github.io/WISER-RL/
     image: ./assets/WISER.png
 
   - title: "Lightweight Learning from Actuation-Space Demonstrations via Flow Matching for Whole-Body Soft Robotic Grasping"
